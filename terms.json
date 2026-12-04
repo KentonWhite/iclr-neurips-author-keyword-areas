@@ -1,0 +1,115 @@
+{
+  "terms": {
+    "AI safety": [
+      "safety",
+      "jailbreak",
+      "red teaming",
+      "red-teaming",
+      "adversarial robustness",
+      "adversarial attack",
+      "adversarial example",
+      "adversarial training",
+      "backdoor",
+      "data poisoning",
+      "mechanistic interpretability",
+      "unlearning",
+      "reward hacking",
+      "deception",
+      "guardrail",
+      "ai alignment",
+      "llm alignment",
+      "safety alignment",
+      "value alignment"
+    ],
+    "Model development": [
+      "pretraining",
+      "pre-training",
+      "scaling law",
+      "mixture of experts",
+      "mixture-of-experts",
+      "foundation model"
+    ],
+    "AI agents": [
+      "agentic",
+      "llm agent",
+      "language agent",
+      "ai agent",
+      "web agent",
+      "gui agent",
+      "computer use",
+      "tool use",
+      "tool learning",
+      "multi-agent system"
+    ],
+    "LLM reasoning": [
+      "chain of thought",
+      "chain-of-thought",
+      "reasoning model",
+      "llm reasoning",
+      "mathematical reasoning",
+      "test-time scaling"
+    ],
+    "RL for LLMs": [
+      "rlvr",
+      "verifiable reward",
+      "process reward",
+      "grpo",
+      "rlhf",
+      "reinforcement learning from human feedback"
+    ],
+    "Physical AI": [
+      "robot",
+      "embodied",
+      "vision-language-action",
+      "autonomous driving",
+      "humanoid",
+      "locomotion",
+      "robotic manipulation",
+      "robot manipulation"
+    ],
+    "World models": [
+      "world model"
+    ],
+    "AI for science": [
+      "ai for science",
+      "scientific discovery",
+      "molecul",
+      "protein",
+      "drug discovery",
+      "materials",
+      "chemistry",
+      "physics-informed",
+      "partial differential equation",
+      "weather",
+      "climate"
+    ],
+    "Quantum AI": [
+      "quantum"
+    ],
+    "Frontier capabilities": [
+      "pretraining",
+      "pre-training",
+      "scaling law",
+      "mixture of experts",
+      "mixture-of-experts",
+      "foundation model",
+      "chain of thought",
+      "chain-of-thought",
+      "reasoning model",
+      "llm reasoning",
+      "mathematical reasoning",
+      "test-time scaling",
+      "rlvr",
+      "verifiable reward",
+      "process reward",
+      "grpo",
+      "rlhf",
+      "reinforcement learning from human feedback"
+    ]
+  },
+  "exclude": {
+    "Quantum AI": [
+      "quantum chemistry"
+    ]
+  }
+}
