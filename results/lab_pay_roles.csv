@@ -1,0 +1,51 @@
+lab,group,team,title,min_usd,max_usd
+Anthropic,AI safety,,"ML/Research Engineer, Safeguards",350000,500000
+Anthropic,AI safety,,"Research Engineer / Scientist, Alignment",350000,500000
+Anthropic,AI safety,,"Research Engineer, Interpretability",315000,560000
+Anthropic,AI safety,,"Research Scientist, Interpretability",350000,850000
+Anthropic,AI safety,,"Research Scientist/Engineer, Biological Safety",300000,405000
+Anthropic,Frontier development,,"Research Engineer / Performance Engineer, RL Distributed Systems",500000,850000
+Anthropic,Frontier development,,"Research Engineer / Research Scientist, Finetuning",500000,850000
+Anthropic,Frontier development,,"Research Engineer / Research Scientist, RL Frontiers",500000,850000
+Anthropic,Frontier development,,"Research Engineer / Research Scientist, Tokens",350000,500000
+Anthropic,Frontier development,,"Research Engineer / Scientist, Pre-training",500000,850000
+Anthropic,Frontier development,,"Research Engineer, Chip Design RL",500000,850000
+Anthropic,Frontier development,,"Research Engineer, Code RL (Reinforcement Learning)",500000,850000
+Anthropic,Frontier development,,"Research Engineer, Cybersecurity RL",500000,850000
+Anthropic,Frontier development,,"Research Engineer, Machine Learning (RL Velocity)",500000,850000
+Anthropic,Frontier development,,"Research Engineer, Machine Learning (Reinforcement Learning)",500000,850000
+Anthropic,Frontier development,,"Research Engineer, Post-Training Model Evaluations",500000,850000
+Anthropic,Frontier development,,"Research Engineer, Pretraining Scaling",350000,850000
+Anthropic,Frontier development,,"Research Engineer, Production Model Post-Training",350000,500000
+Anthropic,Frontier development,,"Research Engineer, RL Engineering",500000,850000
+Anthropic,Frontier development,,"Security Engineer / Research Engineer, RL Security",320000,405000
+Anthropic,Frontier development,,"Staff Research Engineer, Multi-Agent Scaling",500000,850000
+Anthropic,Frontier development,,"Staff+ Research Engineer, RL Data Platform",500000,850000
+OpenAI,AI safety,Alignment,"Researcher, Alignment",295000,500000
+OpenAI,AI safety,Alignment,"Researcher, Alignment CoT Monitorability",295000,500000
+OpenAI,AI safety,Alignment,"Researcher, Alignment Interpretability",295000,500000
+OpenAI,AI safety,Alignment,"Researcher, Frontier Robustness",295000,500000
+OpenAI,AI safety,Safety Systems,"Researcher, Agent Safety, Oversight and System Mitigations",380000,500000
+OpenAI,AI safety,Safety Systems,"Researcher, Agent Safety, Training and Evaluations",380000,500000
+OpenAI,AI safety,Safety Systems,"Researcher, Cyber Safety Training",380000,500000
+OpenAI,AI safety,Safety Systems,"Researcher, Frontier Cybersecurity Risks",380000,500000
+OpenAI,AI safety,Safety Systems,"Researcher, Frontier Risk Mitigations",380000,500000
+OpenAI,AI safety,Safety Systems,"Researcher, Misalignment Monitoring Lead",380000,500000
+OpenAI,AI safety,Safety Systems,"Researcher, Multimodal Safety",380000,500000
+OpenAI,AI safety,Safety Systems,"Researcher, Recursive Self-Improvement Safety",380000,500000
+OpenAI,AI safety,Safety Systems,"Researcher, Safety Oversight",380000,500000
+OpenAI,AI safety,Safety Systems,"Researcher, Safety Training",380000,500000
+OpenAI,AI safety,Safety Systems,"Researcher, Safety Training Evals",380000,500000
+OpenAI,Frontier development,Foundations,"RE/RS, Data Understanding (MM)",380000,500000
+OpenAI,Frontier development,Foundations,"Research Scientist / Research Engineer - Foundations, Search",380000,850000
+OpenAI,Frontier development,Foundations,"Research Scientist / Research Engineer - Web Understanding and Structured Retrieval, Search",380000,850000
+OpenAI,Frontier development,Foundations,"Research Scientist / Research Engineer, Safety + Alignment, Search",380000,850000
+OpenAI,Frontier development,Post-training,"Research Engineer / Research Scientist - Post Training, Memory",380000,500000
+OpenAI,Frontier development,Post-training,"Research Engineer / Research Scientist, Health",380000,500000
+OpenAI,Frontier development,Post-training,"Research Engineer / Research Scientist, Human Flourishing",380000,500000
+OpenAI,Frontier development,Post-training,"Research Engineer / Research Scientist, Post-Training — Collective Alignment (User Signals)",380000,500000
+OpenAI,Frontier development,Post-training,"Research Engineer, Codex",380000,500000
+OpenAI,Frontier development,Post-training,"Research Engineer/Research Scientist- Post Training, Model Experience",380000,500000
+OpenAI,Frontier development,Post-training,Research Engineer/Research Scientist-Post Training,380000,500000
+OpenAI,Frontier development,Post-training,"Research Engineer/Research Scientist-Post Training, Proactivity",380000,500000
+OpenAI,Frontier development,Training,"Researcher, Training",300000,600000

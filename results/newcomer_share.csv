@@ -1,0 +1,91 @@
+venue,year,area,rule,newcomers,area_newcomers,share
+iclr,2023,AI safety,keywords,2988,107,0.035809906291834004
+iclr,2023,Model development,keywords,2988,77,0.025769745649263723
+iclr,2023,AI agents,keywords,2988,5,0.0016733601070950468
+iclr,2023,LLM reasoning,keywords,2988,6,0.002008032128514056
+iclr,2023,RL for LLMs,keywords,2988,0,0.0
+iclr,2023,Physical AI,keywords,2988,53,0.017737617135207495
+iclr,2023,World models,keywords,2988,11,0.003681392235609103
+iclr,2023,AI for science,keywords,2988,91,0.030455153949129853
+iclr,2023,Quantum AI,keywords,2988,15,0.0050200803212851405
+iclr,2023,Frontier capabilities,keywords,2988,83,0.027777777777777776
+iclr,2024,AI safety,keywords,4503,207,0.04596935376415723
+iclr,2024,Model development,keywords,4503,224,0.04974461470131024
+iclr,2024,AI agents,keywords,4503,55,0.012214079502553854
+iclr,2024,LLM reasoning,keywords,4503,51,0.011325782811459028
+iclr,2024,RL for LLMs,keywords,4503,45,0.009993337774816789
+iclr,2024,Physical AI,keywords,4503,173,0.03841883188985121
+iclr,2024,World models,keywords,4503,18,0.003997335109926716
+iclr,2024,AI for science,keywords,4503,199,0.04419276038196758
+iclr,2024,Quantum AI,keywords,4503,43,0.009549189429269377
+iclr,2024,Frontier capabilities,keywords,4503,320,0.07106373528758606
+iclr,2025,AI safety,keywords,7790,467,0.059948652118100125
+iclr,2025,Model development,keywords,7790,507,0.0650834403080873
+iclr,2025,AI agents,keywords,7790,204,0.02618741976893453
+iclr,2025,LLM reasoning,keywords,7790,42,0.005391527599486521
+iclr,2025,RL for LLMs,keywords,7790,95,0.012195121951219513
+iclr,2025,Physical AI,keywords,7790,253,0.0324775353016688
+iclr,2025,World models,keywords,7790,59,0.0075738125802310655
+iclr,2025,AI for science,keywords,7790,269,0.03453145057766367
+iclr,2025,Quantum AI,keywords,7790,25,0.003209242618741977
+iclr,2025,Frontier capabilities,keywords,7790,635,0.08151476251604621
+iclr,2026,AI safety,keywords,12104,689,0.05692333113020489
+iclr,2026,Model development,keywords,12104,635,0.0524619960343688
+iclr,2026,AI agents,keywords,12104,663,0.054775280898876406
+iclr,2026,LLM reasoning,keywords,12104,397,0.0327990746860542
+iclr,2026,RL for LLMs,keywords,12104,223,0.018423661599471248
+iclr,2026,Physical AI,keywords,12104,565,0.0466787838730998
+iclr,2026,World models,keywords,12104,90,0.007435558493060146
+iclr,2026,AI for science,keywords,12104,406,0.03354263053536021
+iclr,2026,Quantum AI,keywords,12104,35,0.002891606080634501
+iclr,2026,Frontier capabilities,keywords,12104,1199,0.09905816259087905
+neurips,2023,AI safety,keywords,6719,287,0.042714689685965174
+neurips,2023,Model development,keywords,6719,236,0.035124274445602024
+neurips,2023,AI agents,keywords,6719,17,0.002530138413454383
+neurips,2023,LLM reasoning,keywords,6719,31,0.004613781812769758
+neurips,2023,RL for LLMs,keywords,6719,17,0.002530138413454383
+neurips,2023,Physical AI,keywords,6719,139,0.020687602321774072
+neurips,2023,World models,keywords,6719,23,0.0034231284417324008
+neurips,2023,AI for science,keywords,6719,200,0.02976633427593392
+neurips,2023,Quantum AI,keywords,6719,38,0.005655603512427445
+neurips,2023,Frontier capabilities,keywords,6719,283,0.0421193630004465
+neurips,2024,AI safety,keywords,9125,465,0.05095890410958904
+neurips,2024,Model development,keywords,9125,459,0.0503013698630137
+neurips,2024,AI agents,keywords,9125,88,0.009643835616438357
+neurips,2024,LLM reasoning,keywords,9125,54,0.005917808219178082
+neurips,2024,RL for LLMs,keywords,9125,87,0.009534246575342466
+neurips,2024,Physical AI,keywords,9125,162,0.017753424657534246
+neurips,2024,World models,keywords,9125,38,0.004164383561643835
+neurips,2024,AI for science,keywords,9125,260,0.028493150684931506
+neurips,2024,Quantum AI,keywords,9125,32,0.0035068493150684932
+neurips,2024,Frontier capabilities,keywords,9125,600,0.06575342465753424
+neurips,2025,AI safety,abstract,12939,947,0.07318958188422599
+neurips,2025,Model development,abstract,12939,1633,0.12620758945822708
+neurips,2025,AI agents,abstract,12939,488,0.037715433959347705
+neurips,2025,LLM reasoning,abstract,12939,882,0.0681660097380014
+neurips,2025,RL for LLMs,abstract,12939,507,0.03918386274055182
+neurips,2025,Physical AI,abstract,12939,991,0.0765901537985934
+neurips,2025,World models,abstract,12939,176,0.013602287657469665
+neurips,2025,AI for science,abstract,12939,804,0.06213772316253188
+neurips,2025,Quantum AI,abstract,12939,48,0.003709714815673545
+neurips,2025,Frontier capabilities,abstract,12939,2712,0.2095988870855553
+neurips,2025,AI safety,keywords,12939,650,0.050235721462245926
+neurips,2025,Model development,keywords,12939,622,0.04807172115310302
+neurips,2025,AI agents,keywords,12939,302,0.02334028904861272
+neurips,2025,LLM reasoning,keywords,12939,370,0.02859571837081691
+neurips,2025,RL for LLMs,keywords,12939,146,0.011283715897673699
+neurips,2025,Physical AI,keywords,12939,520,0.040188577169796735
+neurips,2025,World models,keywords,12939,100,0.007728572532653219
+neurips,2025,AI for science,keywords,12939,457,0.03531957647422521
+neurips,2025,Quantum AI,keywords,12939,56,0.004328000618285803
+neurips,2025,Frontier capabilities,keywords,12939,1110,0.08578715511245073
+neurips,2026,AI safety,abstract,17927,1373,0.07658838623305628
+neurips,2026,Model development,abstract,17927,2185,0.1218831929491828
+neurips,2026,AI agents,abstract,17927,1603,0.08941819601718079
+neurips,2026,LLM reasoning,abstract,17927,972,0.05421989178334356
+neurips,2026,RL for LLMs,abstract,17927,1052,0.05868243431695208
+neurips,2026,Physical AI,abstract,17927,1565,0.08729848831371674
+neurips,2026,World models,abstract,17927,525,0.029285435376805936
+neurips,2026,AI for science,abstract,17927,1082,0.06035588776705528
+neurips,2026,Quantum AI,abstract,17927,152,0.008478830813856194
+neurips,2026,Frontier capabilities,abstract,17927,3806,0.2123054610364255
